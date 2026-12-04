@@ -26,6 +26,11 @@
   a { color: var(--accent); text-underline-offset: 3px; }
   a:hover { text-decoration-thickness: 2px; }
   a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--ink); color: var(--paper); padding: 10px 16px; z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
 
   header.hero { border-bottom: 2px solid var(--ink); padding: 56px 0 28px; }
   .eyebrow {
@@ -94,7 +99,8 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">Skip to content</a>
+<main class="wrap" id="main">
 
   <header class="hero">
     <p class="eyebrow">Data Science Portfolio</p>
@@ -172,6 +178,6 @@
     <p>HUANG Hao · Data Science Portfolio · built as a single static HTML page, tested at desktop and mobile widths.</p>
   </footer>
 
-</div>
+</main>
 </body>
 </html>
